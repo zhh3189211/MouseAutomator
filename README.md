@@ -5,7 +5,7 @@ Windows 独占，C# / .NET 8 + WPF + Win32 P/Invoke。已交付 Core 最小闭�
 ## 运行
 
 ```bash
-# 直接运行发布好的单文件 EXE（需 .NET 8 运行时）
+# 运行单文件 EXE（需 .NET 8 运行时；publish/ 不入库，先按下方命令生成一次）
 ./publish/MouseAutomator.App.exe
 
 # 或源码运行
