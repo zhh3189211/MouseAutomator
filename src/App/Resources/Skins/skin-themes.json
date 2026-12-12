@@ -1,0 +1,887 @@
+{
+ "bamboo": {
+  "id": "bamboo",
+  "name": "青竹",
+  "nameEn": "Bamboo",
+  "isDefault": true,
+  "isDark": false,
+  "description": "中式青竹配色，温润耐看，工厂与实验室长时间注视不疲劳",
+  "reference": "自研基准色",
+  "style": {
+   "radiusPanel": 10,
+   "radiusButton": 6,
+   "radiusCard": 8,
+   "shadowPanel": "0 2px 10px rgba(31,63,42,0.06)",
+   "shadowButton": "0 1px 3px rgba(31,63,42,0.10)",
+   "shadowStrong": "0 8px 28px rgba(31,63,42,0.14)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"KaiTi\", \"STKaiti\", \"楷体\", \"Microsoft YaHei\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "bamboo-leaf",
+   "iconPack": "brush",
+   "intensity": "medium",
+   "motif": "竹叶与竹节",
+   "frame": "无框浮起",
+   "backdrop": "bamboo",
+   "note": "楷体标题 + 竹叶底纹 + 无框卡片，中式文人气质"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#EFF3EB",
+    "surface": "#F9FBF6",
+    "raised": "#FFFFFF",
+    "subtle": "#E2EADD",
+    "inset": "#E9EFE5"
+   },
+   "border": {
+    "subtle": "#DCE5D6",
+    "default": "#B9CCB4",
+    "strong": "#8AA785"
+   },
+   "fg": {
+    "primary": "#18251C",
+    "secondary": "#42543F",
+    "muted": "#74856F",
+    "onAccent": "#FFFFFF"
+   },
+   "accent": {
+    "default": "#2F5A3D",
+    "hover": "#254A32",
+    "active": "#1B3A26",
+    "soft": "#D8E6D4"
+   },
+   "status": {
+    "success": "#3B7A4C",
+    "warning": "#8A6412",
+    "danger": "#A83B33",
+    "info": "#2C6A8C"
+   }
+  }
+ },
+ "deepspace": {
+  "id": "deepspace",
+  "name": "深空",
+  "nameEn": "Deep Space",
+  "isDefault": false,
+  "isDark": true,
+  "description": "低照度实验室与暗房环境首选，弱化环境反射干扰",
+  "reference": "VS Code Dark+ / One Dark",
+  "style": {
+   "radiusPanel": 8,
+   "radiusButton": 5,
+   "radiusCard": 6,
+   "shadowPanel": "0 2px 12px rgba(0,0,0,0.45)",
+   "shadowButton": "0 1px 4px rgba(0,0,0,0.55)",
+   "shadowStrong": "0 10px 32px rgba(0,0,0,0.60)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "starfield",
+   "iconPack": "line",
+   "intensity": "strong",
+   "motif": "星尘与轨道",
+   "frame": "细描边玻璃",
+   "backdrop": "deepspace",
+   "note": "星野底纹 + 行星弧点景，弱化环境反射的暗房配色"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#1E2227",
+    "surface": "#25292E",
+    "raised": "#2C3138",
+    "subtle": "#333941",
+    "inset": "#1A1E22"
+   },
+   "border": {
+    "subtle": "#2F353C",
+    "default": "#3D444D",
+    "strong": "#545C66"
+   },
+   "fg": {
+    "primary": "#E4E7EA",
+    "secondary": "#AAB2BC",
+    "muted": "#7A828C",
+    "onAccent": "#121212"
+   },
+   "accent": {
+    "default": "#4E9CF0",
+    "hover": "#6FAEF3",
+    "active": "#1F82EC",
+    "soft": "#203346"
+   },
+   "status": {
+    "success": "#5DBE7C",
+    "warning": "#D8A63C",
+    "danger": "#E06C5B",
+    "info": "#5AB0D8"
+   }
+  }
+ },
+ "graphite": {
+  "id": "graphite",
+  "name": "石墨",
+  "nameEn": "Graphite",
+  "isDefault": false,
+  "isDark": true,
+  "description": "IDE 血统的中性灰，代码区与编辑器场景长时间注视舒适",
+  "reference": "JetBrains Darcula",
+  "style": {
+   "radiusPanel": 4,
+   "radiusButton": 3,
+   "radiusCard": 3,
+   "shadowPanel": "0 1px 6px rgba(0,0,0,0.30)",
+   "shadowButton": "none",
+   "shadowStrong": "0 6px 20px rgba(0,0,0,0.42)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "blueprint",
+   "iconPack": "line",
+   "intensity": "subtle",
+   "motif": "等高线与网格",
+   "frame": "直角硬边",
+   "backdrop": "graphite",
+   "note": "3px 小圆角 + 零阴影 + 等高线底纹，IDE 血统的克制"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#2B2D30",
+    "surface": "#313335",
+    "raised": "#3C3F41",
+    "subtle": "#45494C",
+    "inset": "#25282A"
+   },
+   "border": {
+    "subtle": "#3E4145",
+    "default": "#4E5254",
+    "strong": "#6C7073"
+   },
+   "fg": {
+    "primary": "#DFE1E5",
+    "secondary": "#ADB0B5",
+    "muted": "#808287",
+    "onAccent": "#121212"
+   },
+   "accent": {
+    "default": "#6394F8",
+    "hover": "#85ABFA",
+    "active": "#3273F6",
+    "soft": "#223047"
+   },
+   "status": {
+    "success": "#6AAB65",
+    "warning": "#CD8C5D",
+    "danger": "#E77C85",
+    "info": "#58A5C8"
+   }
+  }
+ },
+ "dawn": {
+  "id": "dawn",
+  "name": "晨曦",
+  "nameEn": "Dawn",
+  "isDefault": false,
+  "isDark": false,
+  "description": "暖白底色，客服与商务场景观感亲和，不刺眼",
+  "reference": "Figma 浅色 / Slack 暖调",
+  "style": {
+   "radiusPanel": 12,
+   "radiusButton": 8,
+   "radiusCard": 10,
+   "shadowPanel": "0 3px 14px rgba(120,80,50,0.08)",
+   "shadowButton": "0 1px 4px rgba(120,80,50,0.12)",
+   "shadowStrong": "0 10px 30px rgba(120,80,50,0.16)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "cloud-soft",
+   "iconPack": "rounded",
+   "intensity": "medium",
+   "motif": "云带与飞鸟",
+   "frame": "大圆角柔影",
+   "backdrop": "dawn",
+   "note": "12px 圆角 + 柔阴影 + 云带底纹，客服与商务场景的亲和感"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#FDF8F4",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "subtle": "#F7EDE4",
+    "inset": "#FBF3EC"
+   },
+   "border": {
+    "subtle": "#EFE1D6",
+    "default": "#DFCCBC",
+    "strong": "#BFA894"
+   },
+   "fg": {
+    "primary": "#2B211A",
+    "secondary": "#5C4A3D",
+    "muted": "#93806F",
+    "onAccent": "#FFFFFF"
+   },
+   "accent": {
+    "default": "#AE492B",
+    "hover": "#953F25",
+    "active": "#7D341F",
+    "soft": "#F8E4DA"
+   },
+   "status": {
+    "success": "#49814E",
+    "warning": "#966C1F",
+    "danger": "#C0392B",
+    "info": "#3D7E9B"
+   }
+  }
+ },
+ "azure": {
+  "id": "azure",
+  "name": "海蓝",
+  "nameEn": "Azure",
+  "isDefault": false,
+  "isDark": false,
+  "description": "通用企业蓝，与 Windows / Office 生态并排显示不割裂",
+  "reference": "Windows Fluent / macOS 蓝",
+  "style": {
+   "radiusPanel": 8,
+   "radiusButton": 6,
+   "radiusCard": 6,
+   "shadowPanel": "0 2px 10px rgba(30,80,150,0.08)",
+   "shadowButton": "0 1px 3px rgba(30,80,150,0.14)",
+   "shadowStrong": "0 8px 26px rgba(30,80,150,0.18)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "water-ripple",
+   "iconPack": "filled",
+   "intensity": "medium",
+   "motif": "鱼群与波纹",
+   "frame": "标准卡片",
+   "backdrop": "azure",
+   "note": "鱼群漩涡 + 海面波纹 + 小船点景，企业蓝的完整场景语言"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#F2F6FC",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "subtle": "#E6EFFB",
+    "inset": "#EDF3FC"
+   },
+   "border": {
+    "subtle": "#DEE8F6",
+    "default": "#C2D4EC",
+    "strong": "#9AB6DE"
+   },
+   "fg": {
+    "primary": "#17212F",
+    "secondary": "#45566E",
+    "muted": "#74879F",
+    "onAccent": "#FFFFFF"
+   },
+   "accent": {
+    "default": "#2563C9",
+    "hover": "#2056AF",
+    "active": "#1B4A95",
+    "soft": "#DEE9FA"
+   },
+   "status": {
+    "success": "#2B8365",
+    "warning": "#9D691A",
+    "danger": "#C63A3A",
+    "info": "#2F72B5"
+   }
+  }
+ },
+ "twilight": {
+  "id": "twilight",
+  "name": "暮紫",
+  "nameEn": "Twilight",
+  "isDefault": false,
+  "isDark": true,
+  "description": "紫调暗色，团队协作类产品的身份标识感强",
+  "reference": "Discord",
+  "style": {
+   "radiusPanel": 14,
+   "radiusButton": 10,
+   "radiusCard": 12,
+   "shadowPanel": "0 4px 18px rgba(40,25,80,0.42)",
+   "shadowButton": "0 2px 6px rgba(40,25,80,0.50)",
+   "shadowStrong": "0 12px 36px rgba(40,25,80,0.58)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "aurora",
+   "iconPack": "rounded",
+   "intensity": "strong",
+   "motif": "极光与紫云",
+   "frame": "大圆角浮起",
+   "backdrop": "twilight",
+   "note": "14px 大圆角 + 极光底纹，协作产品的身份标识感"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#211E2B",
+    "surface": "#282433",
+    "raised": "#302B3E",
+    "subtle": "#3A3450",
+    "inset": "#1B1925"
+   },
+   "border": {
+    "subtle": "#373248",
+    "default": "#474162",
+    "strong": "#5E5680"
+   },
+   "fg": {
+    "primary": "#EDEAF5",
+    "secondary": "#B6AFCC",
+    "muted": "#827A99",
+    "onAccent": "#121212"
+   },
+   "accent": {
+    "default": "#A48EED",
+    "hover": "#BDADF2",
+    "active": "#8162E6",
+    "soft": "#362E52"
+   },
+   "status": {
+    "success": "#4FB07A",
+    "warning": "#D19A3C",
+    "danger": "#E26373",
+    "info": "#5D95DA"
+   }
+  }
+ },
+ "inkjade": {
+  "id": "inkjade",
+  "name": "墨玉",
+  "nameEn": "Ink Jade",
+  "isDefault": false,
+  "isDark": true,
+  "description": "近无彩的低饱和绿灰，极简主义者的克制之选",
+  "reference": "Linear",
+  "style": {
+   "radiusPanel": 6,
+   "radiusButton": 4,
+   "radiusCard": 4,
+   "shadowPanel": "0 1px 8px rgba(0,0,0,0.34)",
+   "shadowButton": "none",
+   "shadowStrong": "0 6px 22px rgba(0,0,0,0.46)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Source Han Serif SC\", \"SimSun\", \"Songti SC\", \"Noto Serif SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "ink-wash",
+   "iconPack": "line",
+   "intensity": "subtle",
+   "motif": "水墨晕染",
+   "frame": "近无框",
+   "backdrop": "inkjade",
+   "note": "4px 微圆角 + 无按钮阴影 + 水墨晕染，极简主义者的克制"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#1C1F1D",
+    "surface": "#222624",
+    "raised": "#282D2A",
+    "subtle": "#2F3532",
+    "inset": "#171A18"
+   },
+   "border": {
+    "subtle": "#2C312E",
+    "default": "#3A413D",
+    "strong": "#515A55"
+   },
+   "fg": {
+    "primary": "#E8EBE9",
+    "secondary": "#A9B1AD",
+    "muted": "#79817D",
+    "onAccent": "#121212"
+   },
+   "accent": {
+    "default": "#7FC7A4",
+    "hover": "#98D2B6",
+    "active": "#5CB78B",
+    "soft": "#2A3A33"
+   },
+   "status": {
+    "success": "#6FBE92",
+    "warning": "#C9A34E",
+    "danger": "#DC7266",
+    "info": "#6FA8C0"
+   }
+  }
+ },
+ "amber": {
+  "id": "amber",
+  "name": "琥珀",
+  "nameEn": "Amber",
+  "isDefault": false,
+  "isDark": true,
+  "description": "暖褐暗色，长时间编辑参数时不产生冷硬感",
+  "reference": "Sublime Text / Obsidian 暖调",
+  "style": {
+   "radiusPanel": 10,
+   "radiusButton": 6,
+   "radiusCard": 8,
+   "shadowPanel": "0 3px 14px rgba(60,40,15,0.42)",
+   "shadowButton": "0 1px 4px rgba(60,40,15,0.50)",
+   "shadowStrong": "0 10px 30px rgba(60,40,15,0.55)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "amber-drip",
+   "iconPack": "filled",
+   "intensity": "medium",
+   "motif": "琥珀晶体与垂坠",
+   "frame": "温润圆角",
+   "backdrop": "amber",
+   "note": "晶体簇点景 + 琥珀垂坠暖调，编辑长参数时的温润感"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#241D16",
+    "surface": "#2B231A",
+    "raised": "#342B20",
+    "subtle": "#3D3226",
+    "inset": "#1D1711"
+   },
+   "border": {
+    "subtle": "#362C21",
+    "default": "#483A2C",
+    "strong": "#63503C"
+   },
+   "fg": {
+    "primary": "#F0E4D4",
+    "secondary": "#C4B096",
+    "muted": "#9A8768",
+    "onAccent": "#121212"
+   },
+   "accent": {
+    "default": "#E0953C",
+    "hover": "#E5A65B",
+    "active": "#C97C20",
+    "soft": "#3E3122"
+   },
+   "status": {
+    "success": "#7FA860",
+    "warning": "#DDA63E",
+    "danger": "#DC6B58",
+    "info": "#6FA3B8"
+   }
+  }
+ },
+ "cinnabar": {
+  "id": "cinnabar",
+  "name": "朱砂",
+  "nameEn": "Cinnabar",
+  "isDefault": false,
+  "isDark": false,
+  "description": "东方红主调，用于强调品牌与安全相关的告警场景",
+  "reference": "Adobe 系 / 国潮",
+  "style": {
+   "radiusPanel": 6,
+   "radiusButton": 3,
+   "radiusCard": 4,
+   "shadowPanel": "0 2px 8px rgba(120,50,40,0.12)",
+   "shadowButton": "0 1px 2px rgba(120,50,40,0.16)",
+   "shadowStrong": "0 6px 18px rgba(120,50,40,0.20)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Source Han Serif SC\", \"SimSun\", \"Songti SC\", \"Noto Serif SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "paper-fiber",
+   "iconPack": "brush",
+   "intensity": "strong",
+   "motif": "宣纸与朱砂印章",
+   "frame": "方角印章",
+   "backdrop": "cinnabar",
+   "note": "3px 方角 + 宣纸肌理 + 印章点景，国潮品牌的强识别"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#FDF5F3",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "subtle": "#FBEAE6",
+    "inset": "#FCF1EE"
+   },
+   "border": {
+    "subtle": "#F2DDD7",
+    "default": "#E2BDB2",
+    "strong": "#C49383"
+   },
+   "fg": {
+    "primary": "#2C1A16",
+    "secondary": "#5E423A",
+    "muted": "#95736A",
+    "onAccent": "#FFFFFF"
+   },
+   "accent": {
+    "default": "#C0392B",
+    "hover": "#A73225",
+    "active": "#8E2A20",
+    "soft": "#F9E6E0"
+   },
+   "status": {
+    "success": "#468151",
+    "warning": "#9E6D19",
+    "danger": "#A61B1B",
+    "info": "#2F6E8C"
+   }
+  }
+ },
+ "frost": {
+  "id": "frost",
+  "name": "霜灰",
+  "nameEn": "Frost",
+  "isDefault": false,
+  "isDark": false,
+  "description": "纯中性浅灰，最高可读性，适合打印与投屏演示",
+  "reference": "Notion",
+  "style": {
+   "radiusPanel": 6,
+   "radiusButton": 4,
+   "radiusCard": 4,
+   "shadowPanel": "0 1px 6px rgba(60,70,80,0.10)",
+   "shadowButton": "0 1px 2px rgba(60,70,80,0.12)",
+   "shadowStrong": "0 4px 14px rgba(60,70,80,0.14)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "frost-crystal",
+   "iconPack": "line",
+   "intensity": "subtle",
+   "motif": "霜晶与雪",
+   "frame": "方正轻量",
+   "backdrop": "frost",
+   "note": "纯中性灰 + 霜晶底纹，最高可读性，适合打印投屏"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#F5F5F5",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "subtle": "#EDEDED",
+    "inset": "#F1F1F1"
+   },
+   "border": {
+    "subtle": "#E8E8E8",
+    "default": "#D6D6D6",
+    "strong": "#B0B0B0"
+   },
+   "fg": {
+    "primary": "#1F1F1F",
+    "secondary": "#4D4D4D",
+    "muted": "#7A7A7A",
+    "onAccent": "#FFFFFF"
+   },
+   "accent": {
+    "default": "#4A5568",
+    "hover": "#3D4656",
+    "active": "#313844",
+    "soft": "#E9ECF0"
+   },
+   "status": {
+    "success": "#3F7A4E",
+    "warning": "#9E6D14",
+    "danger": "#B03A3A",
+    "info": "#3B6E8F"
+   }
+  }
+ },
+ "neon": {
+  "id": "neon",
+  "name": "霓虹",
+  "nameEn": "Neon",
+  "isDefault": false,
+  "isDark": true,
+  "description": "高饱和赛博配色，展会演示与大屏展示冲击力最强",
+  "reference": "赛博朋克 2077 / 未来科幻 UI",
+  "style": {
+   "radiusPanel": 4,
+   "radiusButton": 2,
+   "radiusCard": 2,
+   "shadowPanel": "0 0 0 1px rgba(0,229,199,0.28), 0 4px 20px rgba(0,229,199,0.18)",
+   "shadowButton": "0 0 12px rgba(0,229,199,0.45)",
+   "shadowStrong": "0 0 24px rgba(0,229,199,0.60)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "circuit",
+   "iconPack": "neon-glyph",
+   "intensity": "strong",
+   "motif": "电路与霓虹辉光",
+   "frame": "发光描边",
+   "backdrop": "neon",
+   "note": "2px 硬角 + 霓虹辉光 + 电路网格，展会大屏的冲击力"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#0B0714",
+    "surface": "#140D24",
+    "raised": "#1C1333",
+    "subtle": "#261A45",
+    "inset": "#080512"
+   },
+   "border": {
+    "subtle": "#251A42",
+    "default": "#38265F",
+    "strong": "#553A88"
+   },
+   "fg": {
+    "primary": "#F2E9FF",
+    "secondary": "#B9A6DB",
+    "muted": "#7E6DA3",
+    "onAccent": "#121212"
+   },
+   "accent": {
+    "default": "#00E5C7",
+    "hover": "#0AFFDF",
+    "active": "#00B29B",
+    "soft": "#0F2E2B"
+   },
+   "status": {
+    "success": "#39E58C",
+    "warning": "#FFC24D",
+    "danger": "#FF4D8D",
+    "info": "#4DA3FF"
+   }
+  }
+ },
+ "dragon": {
+  "id": "dragon",
+  "name": "龙纹",
+  "nameEn": "Dragon",
+  "isDefault": false,
+  "isDark": true,
+  "description": "青花为底云龙相随，明制五爪风火轮，皇家气不僭越",
+  "reference": "明嘉靖青花云龙纹 / 《艺术家》龙纹纹样考",
+  "style": {
+   "radiusPanel": 2,
+   "radiusButton": 2,
+   "radiusCard": 2,
+   "shadowPanel": "0 4px 18px rgba(0,0,0,0.55)",
+   "shadowButton": "0 1px 4px rgba(0,0,0,0.60)",
+   "shadowStrong": "0 12px 34px rgba(0,0,0,0.62)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Source Han Serif SC\", \"SimSun\", \"Songti SC\", \"Noto Serif SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "dragon-scale",
+   "iconPack": "seal",
+   "intensity": "strong",
+   "motif": "明制云龙与鳞纹",
+   "frame": "直角描金",
+   "backdrop": "dragon",
+   "note": "2px 直角 + 描金云龙，明式云龙纹的制式化表达"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#141826",
+    "surface": "#1C2233",
+    "raised": "#252D42",
+    "subtle": "#2E3852",
+    "inset": "#0F1320"
+   },
+   "border": {
+    "subtle": "#232B3F",
+    "default": "#38435F",
+    "strong": "#526082"
+   },
+   "fg": {
+    "primary": "#EDEFF6",
+    "secondary": "#B2B9CC",
+    "muted": "#7E869C",
+    "onAccent": "#121212"
+   },
+   "accent": {
+    "default": "#8FA9D6",
+    "hover": "#A9BDE0",
+    "active": "#6A8CC8",
+    "soft": "#2B3450"
+   },
+   "status": {
+    "success": "#5CB183",
+    "warning": "#D6A455",
+    "danger": "#DE7166",
+    "info": "#6BA3D8"
+   }
+  }
+ },
+ "cloud": {
+  "id": "cloud",
+  "name": "云纹",
+  "nameEn": "Cloud",
+  "isDefault": false,
+  "isDark": false,
+  "description": "明式团云，云头对称如意、云躯回旋、云尾展翼，寓意高升如意",
+  "reference": "明式团云纹 / 中国工艺美术学会云纹考",
+  "style": {
+   "radiusPanel": 16,
+   "radiusButton": 12,
+   "radiusCard": 14,
+   "shadowPanel": "0 4px 18px rgba(60,100,130,0.10)",
+   "shadowButton": "0 2px 6px rgba(60,100,130,0.12)",
+   "shadowStrong": "0 12px 34px rgba(60,100,130,0.16)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Source Han Serif SC\", \"SimSun\", \"Songti SC\", \"Noto Serif SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "ruyun",
+   "iconPack": "rounded",
+   "intensity": "medium",
+   "motif": "明式团云",
+   "frame": "大圆角云头",
+   "backdrop": "cloud",
+   "note": "16px 大圆角 + 团云底纹，明式团云的对称与圆润"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#EAF1F5",
+    "surface": "#F8FBFD",
+    "raised": "#FFFFFF",
+    "subtle": "#DCE9F1",
+    "inset": "#E4EEF4"
+   },
+   "border": {
+    "subtle": "#D3E3ED",
+    "default": "#B2CBDA",
+    "strong": "#87A9BE"
+   },
+   "fg": {
+    "primary": "#152430",
+    "secondary": "#405968",
+    "muted": "#738C9C",
+    "onAccent": "#FFFFFF"
+   },
+   "accent": {
+    "default": "#1F5C7D",
+    "hover": "#194D69",
+    "active": "#143D55",
+    "soft": "#D3E4EF"
+   },
+   "status": {
+    "success": "#2E7D5A",
+    "warning": "#96701A",
+    "danger": "#A83B33",
+    "info": "#2C6A8C"
+   }
+  }
+ },
+ "meander": {
+  "id": "meander",
+  "name": "回纹",
+  "nameEn": "Meander",
+  "isDefault": false,
+  "isDark": false,
+  "description": "商周云雷纹的直角化，连续回字连续构图，源于青铜礼器",
+  "reference": "商周云雷纹 / 纹章九州展",
+  "style": {
+   "radiusPanel": 0,
+   "radiusButton": 0,
+   "radiusCard": 0,
+   "shadowPanel": "none",
+   "shadowButton": "none",
+   "shadowStrong": "0 0 0 2px rgba(138,79,42,0.28)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Source Han Serif SC\", \"SimSun\", \"Songti SC\", \"Noto Serif SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "meander",
+   "iconPack": "bronze",
+   "intensity": "strong",
+   "motif": "商周云雷纹",
+   "frame": "全直角回纹边框",
+   "backdrop": "huiwen",
+   "note": "0px 零圆角 + 回纹边框，商周青铜器的几何秩序"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#F1EAE0",
+    "surface": "#FAF7F1",
+    "raised": "#FFFFFF",
+    "subtle": "#E7DCCC",
+    "inset": "#EDE4D6"
+   },
+   "border": {
+    "subtle": "#E0D3C0",
+    "default": "#C3B096",
+    "strong": "#9C8365"
+   },
+   "fg": {
+    "primary": "#241A10",
+    "secondary": "#4E3D2B",
+    "muted": "#826F58",
+    "onAccent": "#FFFFFF"
+   },
+   "accent": {
+    "default": "#8A4F2A",
+    "hover": "#74411F",
+    "active": "#5C3418",
+    "soft": "#EDDDCC"
+   },
+   "status": {
+    "success": "#3E7048",
+    "warning": "#8A6414",
+    "danger": "#9E3428",
+    "info": "#2F6076"
+   }
+  }
+ },
+ "drift": {
+  "id": "drift",
+  "name": "流云",
+  "nameEn": "Drift Cloud",
+  "isDefault": false,
+  "isDark": true,
+  "description": "清代带状行云，无明确云头云尾，不规则盘旋冉冉上升",
+  "reference": "清式带状行云纹",
+  "style": {
+   "radiusPanel": 18,
+   "radiusButton": 14,
+   "radiusCard": 16,
+   "shadowPanel": "0 5px 22px rgba(20,28,50,0.48)",
+   "shadowButton": "0 2px 8px rgba(20,28,50,0.55)",
+   "shadowStrong": "0 14px 40px rgba(20,28,50,0.62)",
+   "fontBody": "\"Microsoft YaHei\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\"",
+   "fontDisplay": "\"Source Han Serif SC\", \"SimSun\", \"Songti SC\", \"Noto Serif SC\"",
+   "fontMono": "\"Consolas\", \"Cascadia Mono\", \"JetBrains Mono\", \"Menlo\"",
+   "texture": "drifting-cloud",
+   "iconPack": "brush",
+   "intensity": "strong",
+   "motif": "清式带状行云",
+   "frame": "18px 柔化圆角",
+   "backdrop": "liuyun",
+   "note": "18px 大圆角 + 行云飘带，清代行云不规则盘旋的流动感"
+  },
+  "tokens": {
+   "bg": {
+    "canvas": "#141826",
+    "surface": "#1C2233",
+    "raised": "#252D42",
+    "subtle": "#2E3852",
+    "inset": "#0F1320"
+   },
+   "border": {
+    "subtle": "#232B3F",
+    "default": "#38435F",
+    "strong": "#526082"
+   },
+   "fg": {
+    "primary": "#EDEFF6",
+    "secondary": "#B2B9CC",
+    "muted": "#7E869C",
+    "onAccent": "#141826"
+   },
+   "accent": {
+    "default": "#8FA9D6",
+    "hover": "#A6BCDF",
+    "active": "#7590BC",
+    "soft": "#2B3450"
+   },
+   "status": {
+    "success": "#5CB183",
+    "warning": "#D6A455",
+    "danger": "#DE7166",
+    "info": "#6BA3D8"
+   }
+  }
+ }
+}

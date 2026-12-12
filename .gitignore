@@ -1,0 +1,27 @@
+# 构建输出
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+
+# 发布产物（由 dotnet publish 生成，不入库）
+publish/
+
+# 工作区私有数据（会话记忆等）
+.workbuddy/
+
+# IDE / 工具
+.vs/
+.idea/
+*.user
+*.suo
+
+# 调试残留产物
+*.bak
+main-check.png*
+tray-probe.txt
+icon-preview.png
+ui-check.png
+smoke.png
+step1-added.png
+step2-picked.png

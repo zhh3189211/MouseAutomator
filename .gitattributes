@@ -1,0 +1,6 @@
+# 统一换行与二进制判定，避免不同机器提交产生无意义 diff
+* text=auto
+
+*.ico binary
+*.jpg binary
+*.png binary

@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Core\MouseAutomator.Core.csproj" />
+    <ProjectReference Include="..\Platform.Windows\MouseAutomator.Platform.Windows.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      启用 UseWindowsForms 后 SDK 会把 System.Windows.Forms / System.Drawing 塞进全局 using，
+      与本项目大量 WPF 类型（Application / Point / Color / Button）同名冲突。
+      只在 TrayIconService 里用别名引用，别处不受影响。
+    -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Skins\skin-themes.json" LogicalName="MouseAutomator.Skins" />
+    <EmbeddedResource Include="Resources\Localization\*.json" />
+    <Resource Include="Resources\Backdrops\*.jpg" />
+    <!-- 同一个 ico 既做 EXE 图标，也做 WPF 窗口/托盘图标，避免三处不一致 -->
+    <Resource Include="Resources\AppIcon.ico" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <!-- 托盘用 NotifyIcon；WPF 与 WinForms 同属桌面共享框架，可共存 -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Resources\AppIcon.ico</ApplicationIcon>
+    <AssemblyTitle>Mouse Automator</AssemblyTitle>
+    <Product>Mouse Automator</Product>
+  </PropertyGroup>
+
+</Project>
