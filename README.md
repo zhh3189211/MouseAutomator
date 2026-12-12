@@ -92,3 +92,10 @@ dotnet run --project tools/Smoke/Smoke.csproj
 - 单文件 EXE 为 framework-dependent（约 1.6MB），目标机需安装 .NET 8 运行时；未做 self-contained 全量打包。
 - 真实鼠标注入的端到端交互尚未在人工监督下验证；自动化验证仅覆盖 Core 调度（假注入器）与 Win32 只读探测。
 - 换肤的色彩/字体/圆角/图标 Token 已接入；插画背景与纹理采用轻量风格键，未渲染完整 7 层插画。
+
+## 许可证
+
+MIT License，版权归 zhh3189211 所有，详见 [LICENSE](LICENSE)。
+
+允许商用、修改、再分发，只需保留版权声明；软件按「现状」提供，不附带任何担保。皮肤背景图与图标均由本仓库内脚本（`tools/generate_backdrops.py`、`tools/make_icon.py`）生成，无第三方素材。
+
