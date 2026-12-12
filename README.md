@@ -2,10 +2,14 @@
 
 Windows 独占，C# / .NET 8 + WPF + Win32 P/Invoke。已交付 Core 最小闭环 + WPF 界面 + 6 语言包 + 15 款皮肤 + 单文件 EXE。
 
+## 下载
+
+到 [Releases](https://github.com/zhh3189211/MouseAutomator/releases) 取 `MouseAutomator-v1.0-win-x64.exe`，双击即用（需 .NET 8 桌面运行时 x64）。
+
 ## 运行
 
 ```bash
-# 运行单文件 EXE（需 .NET 8 运行时；publish/ 不入库，先按下方命令生成一次）
+# 运行单文件 EXE（需 .NET 8 桌面运行时 x64；publish/ 不入库，先按下方命令生成一次）
 ./publish/MouseAutomator.App.exe
 
 # 或源码运行
@@ -89,7 +93,7 @@ dotnet run --project tools/Smoke/Smoke.csproj
 - 快捷键：通过低级键盘钩子实现，进程未获得键盘焦点时同样生效；不调用 `RegisterHotKey`，因此不与其他应用的全局热键注册冲突。
 - 脚本批量执行为串行，未实现并行。
 - `Easing.EaseInOut` 已实现但默认值为 `Linear`；`PressMs` 仅在 `ClickMode.Click` 下生效。
-- 单文件 EXE 为 framework-dependent（约 1.6MB），目标机需安装 .NET 8 运行时；未做 self-contained 全量打包。
+- 单文件 EXE 为 framework-dependent（约 1.6MB），目标机需安装 **.NET 8 桌面运行时 x64**（Microsoft.WindowsDesktop.App 8.0，非仅 .NET Runtime）；未做 self-contained 全量打包。
 - 真实鼠标注入的端到端交互尚未在人工监督下验证；自动化验证仅覆盖 Core 调度（假注入器）与 Win32 只读探测。
 - 换肤的色彩/字体/圆角/图标 Token 已接入；插画背景与纹理采用轻量风格键，未渲染完整 7 层插画。
 
