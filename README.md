@@ -2,9 +2,31 @@
 
 Windows 独占，C# / .NET 8 + WPF + Win32 P/Invoke。已交付 Core 最小闭环 + WPF 界面 + 6 语言包 + 15 款皮肤 + 单文件 EXE。
 
+> **完全免费、开源（MIT）**：无广告、无内购、不需要注册登录、不联网上传任何数据。详见[免费说明](#免费说明)。
+
 ## 下载
 
 到 [Releases](https://github.com/zhh3189211/MouseAutomator/releases) 取 `MouseAutomator-v1.0-win-x64.exe`，双击即用（需 .NET 8 桌面运行时 x64）。
+
+## 截图
+
+左侧动作列表 + 右侧属性编辑器 + 底部可视化时间轴（拖拽色块即可调整前置延时与时长）：
+
+![动作编辑 — 青竹皮肤，中文界面](docs/screenshots/editor-zh-bamboo.png)
+
+同一份脚本换皮肤、换语言立即生效 —— 深空皮肤 + 英文界面：
+
+![动作编辑 — 深空皮肤，英文界面](docs/screenshots/editor-en-deepspace.png)
+
+内置 15 款皮肤（从「皮肤」下拉随时切换），这里抽三款看配色差异：
+
+| 朱砂（浅色） | 墨玉（深色） | 晨曦（浅色） |
+|---|---|---|
+| ![朱砂](docs/screenshots/editor-zh-cinnabar.png) | ![墨玉](docs/screenshots/editor-zh-inkjade.png) | ![晨曦](docs/screenshots/editor-zh-dawn.png) |
+
+点关闭按钮时的询问框（「本次运行内不再询问」只对当前进程有效，重启后仍会询问）：
+
+![关闭询问框](docs/screenshots/close-dialog-zh.png)
 
 ## 运行
 
@@ -96,6 +118,16 @@ dotnet run --project tools/Smoke/Smoke.csproj
 - 单文件 EXE 为 framework-dependent（约 1.6MB），目标机需安装 **.NET 8 桌面运行时 x64**（Microsoft.WindowsDesktop.App 8.0，非仅 .NET Runtime）；未做 self-contained 全量打包。
 - 真实鼠标注入的端到端交互尚未在人工监督下验证；自动化验证仅覆盖 Core 调度（假注入器）与 Win32 只读探测。
 - 换肤的色彩/字体/圆角/图标 Token 已接入；插画背景与纹理采用轻量风格键，未渲染完整 7 层插画。
+
+## 免费说明
+
+这个程序**完全免费**，没有付费版，也没有「免费版功能阉割」：
+
+- **不要钱、不要账号**：不注册、不登录、不绑邮箱，下载解压即用，全部功能开箱可用。
+- **没有广告和内购**：界面里没有推广位，没有「解锁高级功能」「升级专业版」这类入口。
+- **不联网**：源码里没有任何网络调用（可自行 `grep -r "HttpClient\|WebClient\|Socket" src/` 验证），不上传脚本、鼠标轨迹或统计信息。本地只写两处：EXE 同目录的 `config.json`，以及 `%LocalAppData%\MouseAutomator\` 下的脚本文件。
+- **可自行编译审计**：全部源码在本仓库，MIT 许可，想确认行为可直接读代码或自己构建（见[运行](#运行)）。
+- 如果它帮你省了时间，给个 Star 就够了；没有捐赠要求，也没有任何功能需要付费解锁。
 
 ## 许可证
 
